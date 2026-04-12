@@ -1,0 +1,14 @@
+﻿namespace Domain.Models;
+
+public class Student: BaseEntity
+{
+    public string Surname { get; set; }
+    public int Age { get; set; }
+    public Group Group { get; set; }
+    public static int id;
+    public Student()
+    {
+        Id = id;
+        id++;
+    }
+}
